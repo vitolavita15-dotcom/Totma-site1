@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Народные промыслы Тотьмы</title>
+    <style>
+        iframe{
+            width: 100%;
+            max-width: 800px;
+            height: 450px;
+            border-radius: 15px;
+            border: none;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+        }
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+	.Kon {
+  	     display: flex;
+  	     justify-content: space-between; 
+  	     align-items: center;            
+	}
+
+	.Kon .center-text {
+  	     flex-grow: 1;                  
+  	     text-align: center;             
+	}
+
+	.Kon .right-text {
+  	     font-weight: bold;              
+  	     text-align: right;             
+	}
+        .header {
+            background: green;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+	.card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            border-radius: 20px;
+            padding: 1.5rem;
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: 1px solid rgba(255,255,255,0.4);
+	}
+        .card:hover {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(8px);
+            transform: translateY(-5px);
+	}
+
+        .card h3 {
+            color: #1e4a6b;
+            margin-bottom: 0.75rem;
+            font-size: 1.3rem;
+        }
+
+        .card p {
+            color: #334155;
+            margin-bottom: 1rem;
+        }
+
+        .fact-icon {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+        .img-text {
+            background: #c4a57b;
+            height: 50px;
+            line-height: 50px;
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+            color: white;
+            border-radius: 10px;
+        }
+        h2 {
+            color: #2d5a3b;
+        }
+        .footer {
+            background: #2d5a3b;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+        nav{
+            margin-top: 20px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            border-bottom: 2px solid transparent;
+            margin: 0 12px;
+        }
+        nav a.active {
+            border-bottom-color: white;
+        }
+        nav a:hover {
+            border-bottom-color: white;
+        }
+        .page {
+            display: none;
+        }
+        .page.active{
+            display: block;
+        }
+	body {
+            background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url("7.png");
+    	    background-size: cover;
+    	    background-attachment: fixed;
+    	    background-position: center;
+    	    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    	    color: #1a2a3a;
+    	    line-height: 1.6;
+            }
+	.page, .card, .places-list, .plan-output {
+            background: rgba(255, 255, 255, 0.37);
+            backdrop-filter: blur(2px);
+            border-radius: 30px;
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            }
+	.card:hover {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(8px);
+            transform: translateY(-5px);            
+            }
+            .quiz-btn {
+                background: #2d5a3b;
+                color: white;
+                border: none;
+                padding: 12px 30px;
+                font-size: 16px;
+                font-weight: bold;
+                border-radius: 8px;
+                cursor: pointer;
+                transition: all 0.3s ease;
+                margin-top: 15px;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+                margin-left:15px;
+            }
+.quiz-btn:hover {
+    background: #1e4a2b;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+.quiz-btn:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+    .question{
+        margin-left: 15px;
+    }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <img src="1.png" style="height: 120px;">
+    <h1><b>Народные промыслы Тотьмы</b></h2>
+    <p><font size = "5"> Вологодская область </font></p>
+     <p>
+        <nav>
+            <a href="#page1" class="nav-link active" data-target="page1">Солеварение</a>
+            <a href="#page2" class="nav-link" data-target="page2">Росписи</a>
+            <a href="#page3" class="nav-link" data-target="page3">Лозоплетение</a>
+            <a href="#page4" class="nav-link" data-target="page4">Другие ремесла</a>
+            <a href="#page5" class="nav-link" data-target="page5">Интерактив</a>
+            <a href="#page6" class="nav-link" data-target="page6">Карта Тотьмы</a>
+        </nav>
+    </p>
+</div>
+ <section id="page1" class="page active">
+    <div class="container">
+        <div class="card">
+           <div class="img-text"> Солеварение</div>
+                <p>Солеварение — один из древнейших промыслов на территории края. Он зародился, предположительно, в XIII в. В период средневековья соль являлась одним из основных и самых ценных местных товаров.</p>
+            <p>Особенностью тотемских соляных источников было достаточно глубокое залегание, поэтому бурить скважины приходилось на значительную глубину — до 100 метров и более. Именно в Тотьме было составлено первое технологическое руководство по бурению скважин «Роспись о том, как зачать делать новые трубы на новом месте», датированное XVII в. и принадлежащее перу тотьмича Семёна Саблина. Соляной раствор, добываемый из недр земли, выпаривали в специально устроенных варницах — сковородах-цренах. На изготовление обыкновенного црена уходило до 400 кованых листов-полиц и до 6 тысяч заклёпочных гвоздей. Именно в этой сковороде и происходил процесс выпаривания соли.</p>
+            <img src="2.png" style="display: block; margin: 0 auto;">
+            <p> Промысел существовал до конца ХIХ в.,Кокорев и Раков в 1882 г. даже награждались бронзовой медалью за выварку хорошей соли при дешевой цене, а также за опыты добывания глауберовой соли из отбросов соляного производства. Но вскоре соляной завод в Тотьме закрылся, поскольку местную соль с рынка вытеснил более дешевый продукт – привозная соль, которая добывалась открытым способом. Соляные источники для пищевых целей возобновлялись дважды: в годы Гражданской и Великой Отечественной войн</p>
+    </div>
+    </section>
+    <section id="page2" class="page">
+            <div class="container">
+        <div class="card">
+           <div class="img-text"> Росписи по дереву</div>
+    <p>Если резьба развивалась в основном в среде домашнего крестьянства, то росписи по дереву формировались в промыслы. В Тотемском уезде свободно-кистевой росписью славились Матвеевская
+и Мосеевская волости. Изделия расходились в ближайших селениях
+и продавались на ярмарках и базарах по всему краю. Владели этим
+мастерством люди избранные, они ходили по деревням и предлагали свои услуги по росписи домов их владельцам. Соглашались далеко не все, ведь это была не дешевая услуга, краски стоили дорого и расплачиваться с мастерами приходилось большой монетой.</p>
+<p>В росписи обычно использовали красную, синюю, бордовую, желтую, зеленую и белую краски, на искусно подобранных цветных фонах они казались
+еще ярче и звучнее. Часто мастера применяли белильные оживки – белые блики, которые помогали подчеркнуть форму изображения.</p>
+<img src="3.png" style="display: block; margin: 0 auto;">
+<p> Мотивы росписи зачастую были связаны с миром природы: это деревья, цветы, иногда в композицию включали животных или птиц. Орнамент, как правило, исполнялся на плоскости, композиция рисунка – очень свободная. Иногда мастера завершали
+роспись не кистью, а пальцем, что придавало еще большую непосредственность и без того свободной манере письма.</p></div>
+</section>
+<section id="page3" class="page">
+    <div class="container">
+        <div class="card">
+           <div class="img-text"> Лозоплетение</div>
+    <p> Под лозой подразумевается любой природный материал растительного происхождения, способный при определенной обработке с легкостью гнуться, а в обычных условиях держать форму.
+Название материала – лоза – произошло от виноградной лозы, из которой плели корзины. На Вологодчине материалом для плетения служит ивовый прут Техника плетения из лосы может быть самой разнообразной</p>
+<img src="dqvqC (2).png" style="display: block; margin: 0 auto;" style="width: 50%; height: 50%; object-fit: cover; border-radius: 15px; margin-bottom: 10px;"> 
+</div>
+</section>
+<section id="page4" class="page">
+<div class="container">
+    <div class="card">
+        <div class="img-text"> РЕЗЬБА ПО ДЕРЕВУ</div>
+        <h2>Резьба по дереву</h2>
+        <p>Дерево – излюбленный материал тотемских мастеров. Изобилие лесов делало его доступным, а легкость обработки – широко распространенным. Ремесленники прекрасно разбирались в
+деловых качествах древесины, умели использовать ее пластические свойства. Высочайшего мастерства достигли тотемские мастера храмовой резьбы и скульптуры, их работа ценилась по всей
+губернии и далеко за ее пределами. Известно, например, что пятиярусный позолоченный иконостас Троице-Гледенского собора
+в Великом Устюге – жемчужину не только монастыря, но и всей вологодской земли – резали тотемские мастера братья Николай и Тимофей Богдановы</p>
+    </div>
+
+    <div class="card">
+        <div class="img-text"> ГОНЧАРСТВО </div>
+        <h2>Гончарство</h2>
+        <p>Возник и развивался гончарный промысел в Тотемском уезде благодаря нахождению здесь подходящей глины, легкости добывания и доставки ее к месту работы. Производство гончарных изделий имело кустарный характер, и наемные рабочие встречались довольно редко. У гончара все члены его семьи, обладающие в достаточной степени физической, так или иначе принимали участие в процессе производства.</p>
+    </div>
+
+    <div class="card">
+        <div class="img-text"> ЧУЛОЧНЫЙ ПРОМЫСЕЛ </div>
+        <h2>Чулочный промысел</h2>
+        <p>Ручным вязаньем чулок и носков из льняной пряжи горожанки Тотьмы занимались с незапамятных времен. Возникновение его можно объяснить изобилием льна в окрестностях города. В течение года в Тотьме вырабатывалось до 14000 пар носков и чулок ценой от 20–30 копеек за пару, всего по средней сложности на 3000 рублей. Сбыт производился местным торговцам, которым чулочницы часто меняли свои изделия на товар для продовольствия и домашнего обихода. Кроме того, ежегодно
+в конце июня приезжал из Галича в Тотьму закупщик носков – некто купец Голубев, который набирал до 7 тысяч пар чулочного товара у тотемских мастериц для Нижегородской ярмарки, где
+и перепродавал его. Носки, скупленные тотемскими торговцами, шли в Москву в чулочные лавки и в небольшом количестве в Петербург. Ручным вязаньем чулок и носков из льняной пряжи горожанки Тотьмы занимались с незапамятных времен.</p>
+    </div>
+
+    <div style="background: #e8ddd0; padding: 20px; border-radius: 10px; margin-top: 20px;">
+        <h2>История промыслов</h2>
+        <p>В старину Тотьма была богатым купеческим городом. Местные умельцы создавали посуду, шкатулки и корзины, которые продавали по всей России. Сегодня традиции сохраняются в Тотемском музее и на мастер-классах.</p>
+    </div>
+</section>
+<section id="page5" class="page">
+    <div class="question">
+        <p><b>1. Что плетут из лозы?</b></p>
+        <label><input type="radio" name="q2" value="correct"> Корзина</label><br>
+        <label><input type="radio" name="q2" value="wrong"> Лапти</label><br>
+        <label><input type="radio" name="q2" value="wrong"> Солонка</label>
+    </div>
+     <div class="question">
+        <p><b>2. В каком веке зародилось солеварение в Тотьме?</b></p>
+        <label><input type="radio" name="q1" value="wrong"> В ХX веке</label><br>
+        <label><input type="radio" name="q1" value="wrong"> В ХIХ веке</label><br>
+        <label><input type="radio" name="q1" value="correct"> В ХIII веке</label>
+    </div>
+     <div class="question">
+        <p><b>3. Материл для плетения на Вологолчине?</b></p>
+        <label><input type="radio" name="q3" value="wrong"> Виноградная лоза</label><br>
+        <label><input type="radio" name="q3" value="correct"> Ивовый прут</label><br>
+        <label><input type="radio" name="q3" value="wrong"> Ротанговая лоза</label>
+    </div>
+     <div class="question">
+        <p><b>4. Кто первый составил руководство по бурению скважин в XVII веке?</b></p>
+        <label><input type="radio" name="q4" value="correct"> Семён Саблин</label><br>
+        <label><input type="radio" name="q4" value="wrong"> Иван Кусков</label><br>
+        <label><input type="radio" name="q4" value="wrong"> Петр Панов</label>
+    </div>
+<button class="quiz-btn" onclick="Quiz()">
+    Проверить ответы
+</button>
+<div id="quiz-result" style="margin-top: 15px; font-weight: bold;"></div>
+</section>
+<section id="page6" class="page">
+    <div class="img-text"> Карта </div>
+    <div style ="display:flex; justify-content: center; margin: 50px 0">
+    <iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3Aecea443055562b4c066b88094bb91653b02091eeacb5a3c55eb804c89b731960&amp;source=constructor" width="900" height="900" frameborder="4"  >
+    </iframe>
+</div>
+    </section>
+<div class="footer">
+	<div class="Kon">
+  	     <div class="center-text" style="font-style: italic;">Сайт для курсовой работы о народных промыслах Вологодской области — Тотьма</div>
+  	     <div class="right-text">Панов И.В.</div>
+	</div>
+</div>
+<script>
+    const navLinks = document.querySelectorAll('.nav-link');
+    const pages = document.querySelectorAll('.page');
+    navLinks.forEach(link => {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            navLinks.forEach(l => l.classList.remove('active'));
+            this.classList.add('active');
+            const targetId = this.getAttribute('data-target');
+            pages.forEach(page => page.classList.remove('active'));
+            document.getElementById(targetId).classList.add('active');
+        });
+    });
+</script>
+<script>
+    function Quiz() {
+        const q1 = document.querySelector('input[name="q1"]:checked');
+        const q2 = document.querySelector('input[name="q2"]:checked');
+        const q3 = document.querySelector('input[name="q3"]:checked');
+        const q4 = document.querySelector('input[name="q4"]:checked');
+        const resultDiv = document.getElementById('quiz-result');
+        if (q1.value === "correct" && q2.value === "correct" && q3.value === "correct" && q4.value === "correct") {
+            resultDiv.style.color = "green";
+            resultDiv.innerHTML = "Вы - знаток промыслов Тотьмы.";
+        } else {
+            resultDiv.style.color = "red";
+            resultDiv.innerHTML = "Есть ошибки в ответах. Попробуйте еще раз!";
+        }
+    }
+</script>
+</body>
+</html>
